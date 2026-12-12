@@ -12,7 +12,7 @@ extensions puzzle piece.
 - **⋯** always sits right after the last pinned tray icon.
 - Disabling the extension (or locking the screen) puts every icon back where it was.
 
-Requires GNOME Shell 45–49 and the AppIndicator extension
+Requires GNOME Shell 45–50 and the AppIndicator extension
 (`ubuntu-appindicators@ubuntu.com` on Ubuntu, `appindicatorsupport@rgcjonas.gmail.com` elsewhere).
 
 ## Install
